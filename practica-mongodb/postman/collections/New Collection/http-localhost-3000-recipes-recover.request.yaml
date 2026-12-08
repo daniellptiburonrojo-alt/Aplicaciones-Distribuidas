@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:3000/recipes/recover
+description: ""
+url: http://localhost:3000/recipes/recover
+method: GET
+order: 2000

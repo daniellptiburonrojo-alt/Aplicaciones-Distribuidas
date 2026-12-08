@@ -1,0 +1,31 @@
+$kind: http-request
+name: http://localhost:3000/recipes/add
+description: ""
+url: http://localhost:3000/recipes/add
+method: POST
+body:
+  type: json
+  content: "[\r
+
+    \  {\r
+
+    \    \"name\": \"chilaquiles verdes\",\r
+
+    \    \"ingredients\": [\"tortilla\", \"tomatillo\", \"chicken\", \"cream\", \"cheese\"],\r
+
+    \    \"prepTimeInMinutes\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"tacos al pastor\",\r
+
+    \    \"ingredients\": [\"pork\", \"pineapple\", \"achiote\", \"onion\", \"cilantro\"],\r
+
+    \    \"prepTimeInMinutes\": 45\r
+
+    \  }\r
+
+    ]"
+order: 1000
